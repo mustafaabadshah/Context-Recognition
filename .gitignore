@@ -1,0 +1,95 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+build/
+dist/
+downloads/
+eggs/
+.eggs/
+*.egg-info/
+pip-wheel-metadata/
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+.pytest_cache/
+
+# Translations
+*.mo
+*.pot
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# pyenv
+.python-version
+
+# Virtual environments
+venv/
+ENV/
+env/
+.venv/
+.ENV/
+venv.bak/
+
+# PyCharm
+.idea/
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# OneDrive
+OneDriveTemp/
+
+# Database files
+*.db
+*.sqlite3
+database/*.db
+
+# Logs
+*.log
+
+# Environment / credentials
+.env
+.env.local
+.env.*.local
+credentials.json
+*.pem
+*.key
+
+# Editor temp files
+*~
+*.swp
+*.swo
+
+# Model weights and large binaries
+# These can be tracked with Git LFS instead of Git
+yolov8n.pt
+*.pt
+*.pth
+
+# Build outputs
+*.egg
